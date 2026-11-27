@@ -1,0 +1,12 @@
+{
+  "name": "Northstar synthetic memory",
+  "cases": [
+    {
+      "id": "deployment",
+      "query": "northstar deployment",
+      "expectedSources": [
+        "memory/deployment.md"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "recall-check",
+  "name": "Recall Check",
+  "description": "Run source-based memory retrieval regression checks for OpenClaw.",
+  "version": "0.1.0",
+  "categories": [
+    "memory"
+  ],
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

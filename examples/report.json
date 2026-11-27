@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "id": "deployment",
+      "status": "miss",
+      "latencyMs": 4564,
+      "expectedSources": [
+        "memory/deployment.md"
+      ],
+      "matchedSources": [],
+      "firstRelevantRank": null,
+      "hits": [
+        {
+          "path": "memory/renamed.md",
+          "rank": 1,
+          "score": 0.3970734578879658
+        }
+      ]
+    }
+  ],
+  "passed": 0,
+  "missed": 1,
+  "errors": 0,
+  "hitRate": 0,
+  "meanReciprocalRank": 0,
+  "schemaVersion": 1,
+  "agentId": "main",
+  "suiteName": "Northstar synthetic memory",
+  "suiteFingerprint": "cc2fc012ad4597d04b105dc2130ef0699ee17da5601ca14778ab09f7b7f31383",
+  "maxResults": 5,
+  "openclawVersion": "OpenClaw 2026.11.10 (6ea542f)",
+  "runId": "1795783387979-4fcd9af1-e1cf-4a61-81b6-21d432d9d468",
+  "createdAt": "2026-11-27T12:43:07.979Z",
+  "previousRunId": "1795783372182-4a278ad7-7070-4040-876a-cd39f125c4de",
+  "regressions": [
+    "deployment"
+  ],
+  "improvements": []
+}
